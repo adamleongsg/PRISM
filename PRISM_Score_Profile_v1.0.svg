@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 570" role="img" aria-labelledby="title desc">
+<title id="title">PRISM Score Profile — illustrative company</title>
+<desc id="desc">Product 5 (High confidence), Risk Resilience 2 (High confidence), Industry and Innovation 4 (Moderate confidence), Strategy and Competitive Advantage 4 (Moderate confidence), Market Valuation 3 (Moderate confidence). One circle at each occupied score; score 4 has equal blue I and purple S sectors. Height indicates score; colour and letter identify dimension.</desc>
+<rect width="420" height="570" rx="16" fill="#0A192A"/>
+<text x="210" y="39" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="bold" fill="#FFFFFF">PRISM Score Profile</text>
+<text x="210" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing=".4" fill="#E8C16F">ILLUSTRATIVE COMPANY · PRISM v1.0</text>
+<g stroke="#2D455D" stroke-width="1"><path d="M79 115H400 M79 205H400 M79 295H400 M79 385H400 M79 475H400"/></g>
+<path d="M79 115V475" fill="none" stroke="#96ABC2" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+<text x="30" y="122">5</text><text x="30" y="212">4</text><text x="30" y="302">3</text><text x="30" y="392">2</text><text x="30" y="482">1</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="11" fill="#A8BCD1" text-anchor="middle"><text x="30" y="139">Best</text><text x="30" y="499">Worst</text></g>
+<g stroke="#FFFFFF" stroke-width="1.6">
+<circle cx="79" cy="115" r="30" fill="#D84A4A"/>
+<path d="M79 175 A30 30 0 0 1 79 235 L79 205 Z" fill="#3686DE" stroke="none"/>
+<path d="M79 235 A30 30 0 0 1 79 175 L79 205 Z" fill="#9964D2" stroke="none"/>
+<circle cx="79" cy="205" r="30" fill="none"/>
+<circle cx="79" cy="295" r="30" fill="#269F70"/>
+<circle cx="79" cy="385" r="30" fill="#E9BD36"/>
+</g>
+<g fill="#08111B" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="22">
+<text x="79" y="123">P</text><text x="94" y="212" font-size="20">I</text><text x="64" y="212" font-size="20">S</text><text x="79" y="303">M</text><text x="79" y="393">R</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#FFFFFF" font-size="18" font-weight="bold">
+<text x="120" y="122">Product</text>
+<text x="120" y="187" font-size="16">Industry &amp; Innovation /</text>
+<text x="120" y="208" font-size="16">Strategy &amp; Competitive</text>
+<text x="120" y="229" font-size="16">Advantage</text>
+<text x="120" y="302">Market Valuation</text>
+<text x="120" y="392">Risk Resilience</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#B9CBDD" text-anchor="middle" font-size="12.5">
+<text x="210" y="542">Height = score · Colour and letter = dimension</text>
+</g>
+</svg>
