@@ -2,6 +2,10 @@
 
 **Understand the Business. Understand Its Value.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25092846.svg)](https://doi.org/10.5281/zenodo.25092846)
+
+**Official release:** 13 December 2026 · [Read the published whitepaper on Zenodo](https://doi.org/10.5281/zenodo.25092846).
+
 PRISM is a systematic methodology for evidence-driven company research, founded by Adam Leong and maintained by Million Leaf Pte. Ltd. It examines a business and its estimated economic value through five independent dimensions.
 
 ## The five dimensions
@@ -30,13 +34,13 @@ The whitepaper defines the official rendering rules, including dimension colours
 
 | Resource | Purpose |
 | --- | --- |
-| [Framework Whitepaper v1.0 — PDF](PRISM_Framework_Whitepaper_v1.0.pdf) | Formatted methodology document |
+| [Framework Whitepaper v1.0 — PDF (Zenodo)](https://doi.org/10.5281/zenodo.25092846) | Formatted methodology document |
 | [Framework Whitepaper v1.0 — Markdown](PRISM_Framework_Whitepaper_v1.0.md) | Machine-readable methodology and authoritative reference for AI-assisted research |
 | [Company Research Prompt v1.1](PRISM_Company_Research_Prompt_v1.1.md) | Independent, evidence-driven company analysis and scoring |
 | [Research Reviewer Prompt v1.0](PRISM_Research_Reviewer_Prompt_v1.0.md) | Cross-report verification, reconciliation and final independent assessment |
 | [Score Profile v1.0 — SVG](PRISM_Score_Profile_v1.0.svg) | Illustrative profile and visual reference |
 
-The PDF and Markdown whitepaper represent the same methodology version. The research and reviewer prompts support its application; their version numbers are independent of the methodology version. The whitepaper takes precedence over either prompt in case of inconsistency.
+The Zenodo record is the authoritative published PDF. The Markdown whitepaper represents the same official methodology version. The research and reviewer prompts support its application; their version numbers are independent of the methodology version. The whitepaper takes precedence over either prompt in case of inconsistency.
 
 ## AI-assisted research: Quick start
 
@@ -87,16 +91,19 @@ If an AI cannot access the linked documents, provide the corresponding files dir
 
 ## Publication and licensing
 
-- **Methodology:** PRISM Framework v1.0 — release candidate, December 2026
+- **Methodology:** PRISM Framework v1.0 — officially published 13 December 2026
 - **Founder and author:** Adam Leong ([ORCID](https://orcid.org/0009-0006-8517-8319))
 - **Maintainer:** Million Leaf Pte. Ltd.
-- **Reserved DOI:** 10.5281/zenodo.25092846 (registration pending)
+- **DOI:** [10.5281/zenodo.25092846](https://doi.org/10.5281/zenodo.25092846)
+- **Copyright holder:** Million Leaf Pte. Ltd.
 - **Planned official website:** https://prism.millionleaf.com/ (launch pending)
 
-The whitepaper's original materials are intended for release under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) upon authorised public release and confirmation of rights. This release candidate does not itself grant the planned license. Refer to the whitepaper for licensing scope and exclusions.
+Copyright © 2026 Million Leaf Pte. Ltd. The whitepaper's original materials are licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). Refer to the whitepaper for licensing scope and exclusions.
 
 PRISM is a company research framework, not a personalised investment recommendation or a prediction of future share prices.
 
 ## Methodology attribution
 
 Framework: PRISM Framework v1.0 — Founded by Adam Leong; maintained by Million Leaf Pte. Ltd.
+
+Suggested citation: Leong, A. (2026). *The PRISM Framework: A Systematic Methodology for Company Research* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25092846

@@ -7,13 +7,13 @@
 Founded and authored by Adam Leong
 
 ORCID: https://orcid.org/0009-0006-8517-8319  
-Reserved DOI: 10.5281/zenodo.25092846 (registration pending)
+DOI: 10.5281/zenodo.25092846
 
 Maintained by Million Leaf Pte. Ltd.  
 Version 1.0 | December 2026  
 Open Framework for Business Analysis  
-Intended copyright holder: Million Leaf Pte. Ltd. (pending confirmation)  
-Official release candidate | Planned CC BY-ND 4.0 upon authorised public release
+Copyright © 2026 Million Leaf Pte. Ltd.  
+Official methodology | CC BY-ND 4.0
 
 ## Executive summary
 
@@ -323,7 +323,7 @@ The framework provides a disciplined starting point for company research, not a 
 
 ### Version control and intellectual property
 
-Version 1.0 is the intended first public methodology release. This candidate consolidates the original methodology and subsequent internal revisions; no earlier draft is represented as a published release. Future public revisions must identify the version, release date, changed definitions or scoring rules and implications for historical comparability. Prior scores should not be silently rewritten; reassess or retain them with the original methodology version.
+Version 1.0 is the first official public methodology release. It consolidates the original methodology and subsequent internal revisions; no earlier draft is represented as a published release. Future public revisions must identify the version, release date, changed definitions or scoring rules and implications for historical comparability. Prior scores should not be silently rewritten; reassess or retain them with the original methodology version.
 
 PRISM Framework and PRISM Score Profile identify this methodology and visual representation. No registration of either name as a trademark is claimed. Source material and separately licensed third-party rights remain subject to their own terms.
 
@@ -335,19 +335,19 @@ This paper is for general information and education. It is not a recommendation 
 
 ### Copyright and stewardship
 
-Adam Leong is the founder of the PRISM Framework and author of this white paper. Million Leaf Pte. Ltd. is the official maintainer and intended copyright holder, subject to confirmation of rights and completion of any required assignment.
+Adam Leong is the founder of the PRISM Framework and author of this white paper. Million Leaf Pte. Ltd. is the official maintainer and copyright holder.
 
 ### Public methodology and license
 
-The PRISM methodology is available for independent company research upon public release. Million Leaf Pte. Ltd. maintains the official specification, scoring rules and version history; independent use does not imply official endorsement.
+The PRISM methodology is available for independent company research. Million Leaf Pte. Ltd. maintains the official specification, scoring rules and version history; independent use does not imply official endorsement.
 
-Upon authorised public release and confirmation of rights, the original text, scoring tables, visual specifications and original illustrations in this white paper are intended to be licensed under the Creative Commons Attribution-NoDerivatives 4.0 International license (CC BY-ND 4.0).
+The original text, scoring tables, visual specifications and original illustrations in this white paper are licensed under the Creative Commons Attribution-NoDerivatives 4.0 International license (CC BY-ND 4.0).
 
-The license permits sharing the licensed materials, including commercially, with attribution and a link to the license. Distribution of adapted material requires separate permission unless otherwise permitted by law. Compliant recipients retain their licensed rights. This candidate does not itself grant the planned public license.
+The license permits sharing the licensed materials, including commercially, with attribution and a link to the license. Distribution of adapted material requires separate permission unless otherwise permitted by law. Compliant recipients retain their licensed rights.
 
 ### Suggested attribution
 
-Adam Leong. The PRISM Framework: A Systematic Methodology for Company Research, v1.0 (2026). Million Leaf Pte. Ltd. DOI: 10.5281/zenodo.25092846 (reserved; publication pending).
+Adam Leong. The PRISM Framework: A Systematic Methodology for Company Research, v1.0 (2026). Million Leaf Pte. Ltd. DOI: 10.5281/zenodo.25092846.
 
 ### Scope and exclusions
 
@@ -357,12 +357,12 @@ The license governs copyright and similar rights in the published materials; it 
 
 ### License and official source
 
-Planned license: https://creativecommons.org/licenses/by-nd/4.0/
+License: https://creativecommons.org/licenses/by-nd/4.0/
 
-Planned official site: https://prism.millionleaf.com/ (launch pending).
+Official repository: https://github.com/adamleongsg/PRISM
 
 ## Version history
 
 | Version | Status | Changes |
 | --- | --- | --- |
-| 1.0 | Release candidate, December 2026 | Consolidates the five research dimensions, ordinal scoring, assessment horizon, evidence boundaries, Critical Risk Rule, confidence, accessible Score Profile, publication record and open licensing. First planned public release upon approval. |
+| 1.0 | Official release, December 2026 | Consolidates the five research dimensions, ordinal scoring, assessment horizon, evidence boundaries, Critical Risk Rule, confidence, accessible Score Profile, publication record and open licensing. First official methodology release. |
