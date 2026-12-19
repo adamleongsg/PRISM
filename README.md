@@ -36,23 +36,27 @@ The whitepaper defines the official rendering rules, including dimension colours
 | --- | --- |
 | [Framework Whitepaper v1.0 — PDF (Zenodo)](https://doi.org/10.5281/zenodo.25092846) | Formatted methodology document |
 | [Framework Whitepaper v1.0 — Markdown](PRISM_Framework_Whitepaper_v1.0.md) | Machine-readable methodology and authoritative reference for AI-assisted research |
-| [Company Research Prompt v1.1](PRISM_Company_Research_Prompt_v1.1.md) | Independent, evidence-driven company analysis and scoring |
-| [Research Reviewer Prompt v1.0](PRISM_Research_Reviewer_Prompt_v1.0.md) | Cross-report verification, reconciliation and final independent assessment |
+| [Company Research Prompt v1.2](PRISM_Company_Research_Prompt_v1.2.md) | Independent, evidence-driven company analysis and scoring |
+| [Research Reviewer Prompt v1.1](PRISM_Research_Reviewer_Prompt_v1.1.md) | Cross-report verification, reconciliation and final independent assessment |
 | [Score Profile v1.0 — SVG](PRISM_Score_Profile_v1.0.svg) | Illustrative profile and visual reference |
 
 The Zenodo record is the authoritative published PDF. The Markdown whitepaper represents the same official methodology version. The research and reviewer prompts support its application; their version numbers are independent of the methodology version. The whitepaper takes precedence over either prompt in case of inconsistency.
 
+Research Prompt v1.2 and Reviewer Prompt v1.1 keep the research and review workflow of the previous versions. They change how the source documents are retrieved (the official website first, this repository as an identical mirror) and how the PRISM Score Profile is produced: the AI no longer draws the profile; it builds a link to the official renderer from the final score table, so every profile follows the whitepaper's rendering rules. Earlier versions remain in this repository, unchanged, for reproducibility of reports made with them: [Company Research Prompt v1.1](PRISM_Company_Research_Prompt_v1.1.md) and [Research Reviewer Prompt v1.0](PRISM_Research_Reviewer_Prompt_v1.0.md).
+
 ## AI-assisted research: Quick start
+
+The easiest way is the official website: https://prism.millionleaf.com/prompt generates both prompts below, ready to copy. The steps below do the same using the files in this repository.
 
 ### 1. Research a company
 
 Use an AI assistant with suitable web research and document-reading capabilities. Replace the ticker and exchange below as needed.
 
 ```text
-Read the full PRISM Framework Whitepaper v1.0 and PRISM Company Research Prompt v1.1:
+Read the full PRISM Framework Whitepaper v1.0 and PRISM Company Research Prompt v1.2:
 
 https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Framework_Whitepaper_v1.0.md
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Company_Research_Prompt_v1.1.md
+https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Company_Research_Prompt_v1.2.md
 
 Confirm that both documents have been fully retrieved.
 If either is unavailable, stop and request the document.
@@ -69,13 +73,13 @@ For multi-model research, obtain at least two independent reports using the same
 Submit the reports to a capable AI reviewer with access to the underlying sources.
 
 ```text
-Read the full PRISM Framework Whitepaper v1.0 and PRISM Research Reviewer Prompt v1.0:
+Read the full PRISM Framework Whitepaper v1.0 and PRISM Research Reviewer Prompt v1.1:
 
 https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Framework_Whitepaper_v1.0.md
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Research_Reviewer_Prompt_v1.0.md
+https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Research_Reviewer_Prompt_v1.1.md
 
 Research execution standard:
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Company_Research_Prompt_v1.1.md
+https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Company_Research_Prompt_v1.2.md
 
 Confirm that all three documents have been fully retrieved.
 If any required document is unavailable, stop and request it.
@@ -85,7 +89,7 @@ Research reports: [Attach at least two independent reports]
 Review as-of date: [Specify date or use the current date]
 ```
 
-The reviewer must independently verify material evidence and reconcile disagreements. The final scores are not determined by averaging, voting or model reputation. AI-assisted assessments can contain errors and remain subject to human review.
+Each report ends with a link to the official PRISM Score Profile image, built from its final scores. The reviewer must independently verify material evidence and reconcile disagreements. The final scores are not determined by averaging, voting or model reputation. AI-assisted assessments can contain errors and remain subject to human review.
 
 If an AI cannot access the linked documents, provide the corresponding files directly. Record the methodology and prompt versions used for reproducibility; for an exact historical snapshot, retain the Git commit SHA or use commit-specific file links.
 
@@ -96,7 +100,7 @@ If an AI cannot access the linked documents, provide the corresponding files dir
 - **Maintainer:** Million Leaf Pte. Ltd.
 - **DOI:** [10.5281/zenodo.25092846](https://doi.org/10.5281/zenodo.25092846)
 - **Copyright holder:** Million Leaf Pte. Ltd.
-- **Planned official website:** https://prism.millionleaf.com/ (launch pending)
+- **Official website:** https://prism.millionleaf.com/
 
 Copyright © 2026 Million Leaf Pte. Ltd. The whitepaper's original materials are licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). Refer to the whitepaper for licensing scope and exclusions.
 
