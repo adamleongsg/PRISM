@@ -170,25 +170,26 @@ Present a four-column table: Dimension, Score, Confidence, Rating. List P, R, I,
 
 Do not draw, code, generate or describe your own profile image. The official PRISM Score Profile is rendered only by the official PRISM renderer, which applies the whitepaper's rendering rules. Construct its link from the final reviewed score table:
 
-https://prism.millionleaf.com/api/v1/profile.png?company=COMPANY&ticker=TICKER&date=YYYY-MM-DD&P=_&R=_&I=_&S=_&M=_&P_conf=_&R_conf=_&I_conf=_&S_conf=_&M_conf=_
+https://prism.millionleaf.com/api/v1/profile.png?n=COMPANY&t=TICKER&d=YYYY-MM-DD&s=SSSSS&c=CCCCC
 
-- `company`: the legal issuer name (up to 160 characters).
-- `ticker`: the ticker as commonly quoted, for example ADBE or 0700.HK (up to 40 characters). Omit the parameter if no ticker exists.
-- `date`: the research as-of date, YYYY-MM-DD. It must not be later than the current date in Singapore.
-- `P`, `R`, `I`, `S`, `M`: the final scores, each 1 to 5 or NR.
-- `P_conf`, `R_conf`, `I_conf`, `S_conf`, `M_conf`: High, Moderate or Low for every numerical score. Omit the confidence parameter of an NR dimension.
-- Use only these parameter names, each once, exactly as written; they are case-sensitive. Percent-encode every value: a space becomes %20, & becomes %26, / becomes %2F, + becomes %2B, and so on.
+- `n`: the legal issuer name (up to 160 characters).
+- `t`: the ticker as commonly quoted, for example ADBE or 0700.HK (up to 40 characters). Omit the parameter if no ticker exists.
+- `d`: the research as-of date, YYYY-MM-DD. It must not be later than the current date in Singapore.
+- `s`: exactly five characters, one per dimension, always in PRISM order: P, R, I, S, M. Each character is the final score, 1 to 5, or N for NR.
+- `c`: exactly five characters in the same PRISM order: H for High, M for Moderate, L for Low. Use - in every position where `s` has N, and only there.
+- Use only these parameter names, each once, exactly as written; they are case-sensitive. Percent-encode `n` and `t`: a space becomes %20, a comma becomes %2C, & becomes %26, / becomes %2F, + becomes %2B, and so on.
 
-Example with illustrative values only; replace every value:
+Example with illustrative values only; replace every value. It encodes P 5 High, R 2 High, I 4 Moderate, S NR, M 3 Low:
 
-https://prism.millionleaf.com/api/v1/profile.png?company=Illustrative%20Company%20Inc.&ticker=EXM&date=2026-12-18&P=5&R=2&I=4&S=4&M=3&P_conf=High&R_conf=High&I_conf=Moderate&S_conf=Moderate&M_conf=Moderate
+https://prism.millionleaf.com/api/v1/profile.png?n=Illustrative%20Company%20Inc.&t=EXM&d=2026-12-18&s=524N3&c=HHM-L
 
-Present the link in two ways:
+Present the link in three ways:
 
 - Where the application can display external images, embed it as a Markdown image: `![PRISM Score Profile — legal issuer name](link)`.
 - Always also give the same link as a clickable text link labelled "View / download official PRISM Score Profile".
+- Always also give the same link once more, exactly as constructed, on its own line inside a plain code block, so the user can copy it even if the application rewrites, shortens or redirects links. Do not route the link through a search engine, redirector or link shortener.
 
-Do not claim that the image was displayed, rendered or checked unless you can actually see it. If the link cannot be opened, direct the user to https://prism.millionleaf.com/generator to enter the final scores manually. The score table above is the profile's accessible data table and records every confidence level.
+Do not claim that the image was displayed, rendered or checked unless you can actually see it. If the image does not display or the clickable link has been rewritten (for example into a search-engine link), the user can copy the link from the code block into a browser, or enter the final scores manually at https://prism.millionleaf.com/generator. The score table above is the profile's accessible data table and records every confidence level.
 
 **Research conclusion**
 
