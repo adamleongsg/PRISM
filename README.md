@@ -30,70 +30,27 @@ The illustrative profile above shows P = 5 (High), R = 2 (High), I = 4 (Moderate
 
 The whitepaper defines the official rendering rules, including dimension colours, shared-score markers, confidence and Not Rated representation.
 
-## Repository resources
+## How to use PRISM
 
-| Resource | Purpose |
+Everything is done on the official website, https://prism.millionleaf.com. No account, plugin or API key is needed.
+
+1. **Learn the framework.** The [Framework](https://prism.millionleaf.com/framework) page summarises the five dimensions and the scoring scale. The [Whitepaper](https://prism.millionleaf.com/whitepaper) gives the full definitions and scoring anchors.
+2. **Research a company with AI.** On the [AI Research](https://prism.millionleaf.com/prompt) page, enter a ticker, generate the prompt and paste it into an AI assistant with web search. The AI reads the whitepaper, writes a six-part report and ends with five scores, their confidence levels and a link to the official PRISM Score Profile image.
+3. **Review the results (optional).** Run the same prompt independently in two or more AI assistants, then use step 02 on the same page to have another AI verify the evidence and reconcile the reports into a final assessment. Final scores are not decided by averaging or voting.
+4. **Create a profile manually.** The [Score Generator](https://prism.millionleaf.com/generator) draws an official profile from scores you enter.
+
+AI-assisted assessments can contain errors. Check the evidence, scores and confidence before relying on them. When you publish a PRISM assessment, record the methodology version, the prompt version and the research as-of date.
+
+## Files in this repository
+
+| File | Purpose |
 | --- | --- |
-| [Framework Whitepaper v1.0 — PDF (Zenodo)](https://doi.org/10.5281/zenodo.25092846) | Formatted methodology document |
-| [Framework Whitepaper v1.0 — Markdown](PRISM_Framework_Whitepaper_v1.0.md) | Machine-readable methodology and authoritative reference for AI-assisted research |
-| [Company Research Prompt v1.0](PRISM_Company_Research_Prompt.md) | Independent, evidence-driven company analysis and scoring |
-| [Research Reviewer Prompt v1.0](PRISM_Research_Reviewer_Prompt.md) | Cross-report verification, reconciliation and final independent assessment |
-| [Score Profile v1.0 — SVG](PRISM_Score_Profile_v1.0.svg) | Illustrative profile and visual reference |
+| [Whitepaper v1.0 — PDF (Zenodo)](https://doi.org/10.5281/zenodo.25092846) | The authoritative published methodology |
+| [PRISM_Framework_Whitepaper_v1.0.md](PRISM_Framework_Whitepaper_v1.0.md) | The same methodology in Markdown, for AI assistants |
+| [PRISM_Score_Profile_v1.0.svg](PRISM_Score_Profile_v1.0.svg) | The illustrative profile shown above |
+| [PRISM_Company_Research_Prompt.md](PRISM_Company_Research_Prompt.md) and [PRISM_Research_Reviewer_Prompt.md](PRISM_Research_Reviewer_Prompt.md) | The prompts the website generates, kept here as backup copies that AI assistants can read if the website is unavailable |
 
-The Zenodo record is the authoritative published PDF. The Markdown whitepaper represents the same official methodology version. The research and reviewer prompts support its application; their version numbers are independent of the methodology version. The whitepaper takes precedence over either prompt in case of inconsistency.
-
-Both prompts read the source documents from the official website first, with this repository as an identical mirror. The AI does not draw the PRISM Score Profile itself: it builds a link to the official renderer from the final score table, so every profile follows the whitepaper's rendering rules.
-
-The main branch always holds the current files. File names carry no version; each document's first line states its version. Released versions are marked with Git tags and GitHub releases, and earlier drafts remain in the repository history.
-
-## AI-assisted research: Quick start
-
-The easiest way is the official website: https://prism.millionleaf.com/prompt generates both prompts below, ready to copy. The steps below do the same using the files in this repository.
-
-### 1. Research a company
-
-Use an AI assistant with suitable web research and document-reading capabilities. Replace the ticker and exchange below as needed.
-
-```text
-Read the full PRISM Framework Whitepaper v1.0 and PRISM Company Research Prompt v1.0:
-
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Framework_Whitepaper_v1.0.md
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Company_Research_Prompt.md
-
-Confirm that both documents have been fully retrieved.
-If either is unavailable, stop and request the document.
-Follow the whitepaper and research prompt in full.
-
-Company ticker: ADBE
-Exchange (optional): NASDAQ
-```
-
-### 2. Review independent research reports
-
-For multi-model research, obtain at least two independent reports using the same methodology version, issuer and preferably the same research as-of date. Do not provide one analyst's conclusions to another before the independent research is complete.
-
-Submit the reports to a capable AI reviewer with access to the underlying sources.
-
-```text
-Read the full PRISM Framework Whitepaper v1.0 and PRISM Research Reviewer Prompt v1.0:
-
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Framework_Whitepaper_v1.0.md
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Research_Reviewer_Prompt.md
-
-Research execution standard:
-https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Company_Research_Prompt.md
-
-Confirm that all three documents have been fully retrieved.
-If any required document is unavailable, stop and request it.
-Follow the reviewer prompt in full.
-
-Research reports: [Attach at least two independent reports]
-Review as-of date: [Specify date or use the current date]
-```
-
-Each report ends with a link to the official PRISM Score Profile image, built from its final scores. The reviewer must independently verify material evidence and reconcile disagreements. The final scores are not determined by averaging, voting or model reputation. AI-assisted assessments can contain errors and remain subject to human review.
-
-If an AI cannot access the linked documents, provide the corresponding files directly. Record the methodology and prompt versions used for reproducibility; for an exact historical snapshot, note the release tag or Git commit SHA, or use commit-specific file links.
+The whitepaper takes precedence over the prompts if they ever differ. Prompt file names carry no version; each file's first line states it. Released versions are marked with Git tags and GitHub releases.
 
 ## Publication and licensing
 
