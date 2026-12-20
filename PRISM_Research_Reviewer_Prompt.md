@@ -16,7 +16,7 @@ Before reviewing, read in full:
    - Official: https://prism.millionleaf.com/prompts/PRISM_Company_Research_Prompt.md
    - Mirror (identical file): https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Company_Research_Prompt.md
 
-Use each official address first and its mirror only if the official address cannot be retrieved. Confirm that every document has been fully retrieved. If the whitepaper is unavailable from both addresses, ask the user to attach it and do not proceed without it.
+Use each official address first and its mirror only if the official address cannot be retrieved. Confirm that every document has been fully retrieved. If the whitepaper cannot be retrieved from either address, stop and ask the user to download it from https://prism.millionleaf.com/whitepaper/v1.0.txt and attach it to this conversation; do not proceed without it. If the whitepaper is attached, read the attachment instead of the addresses; it is the same document. If the research prompt cannot be retrieved, continue with the whitepaper as the authoritative standard and say so in the review.
 
 ## Role and objective
 

@@ -10,7 +10,7 @@ Before researching or scoring, read the full official **PRISM Framework Whitepap
 - Official: https://prism.millionleaf.com/whitepaper/v1.0.md
 - Mirror (identical file): https://raw.githubusercontent.com/adamleongsg/PRISM/main/PRISM_Framework_Whitepaper_v1.0.md
 
-Use the official address first and the mirror only if the official address cannot be retrieved. Confirm that the whole whitepaper has been retrieved before scoring. If neither address is available, ask the user to attach the whitepaper; do not claim to have read it, or assign scores, without it.
+Use the official address first and the mirror only if the official address cannot be retrieved. Confirm that the whole whitepaper has been retrieved before scoring. If neither address can be retrieved, stop and ask the user to download the whitepaper from https://prism.millionleaf.com/whitepaper/v1.0.txt and attach it to this conversation. If the whitepaper is attached, read the attachment instead of the addresses; it is the same document. Do not claim to have read the whitepaper, or assign scores, without it.
 
 ## Role and objective
 
